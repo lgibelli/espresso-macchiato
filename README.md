@@ -1,4 +1,6 @@
-# Espresso ☕
+<p align="center"><img src="docs/images/icon.png" width="128" alt="Espresso icon"></p>
+
+<h1 align="center">Espresso ☕</h1>
 
 A lightweight macOS menu bar app that keeps your Mac awake — a full-featured replacement for Coca.
 
