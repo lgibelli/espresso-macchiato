@@ -47,7 +47,7 @@ concurrency:
 
 jobs:
   release:
-    runs-on: macos-26
+    runs-on: macos-latest
     environment: release # add required reviewers in Settings → Environments
     steps:
       - uses: actions/checkout@v5
@@ -148,7 +148,7 @@ jobs:
   # comes from the version and the run (1.0.3 → 10003.<run>), so a release
   # branch may run again.
   app-store:
-    runs-on: macos-26
+    runs-on: macos-latest
     environment: release
     steps:
       - uses: actions/checkout@v5
